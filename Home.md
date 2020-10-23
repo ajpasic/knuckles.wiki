@@ -1,0 +1,2 @@
+#Welcome to the Knuckles wiki!
+We are developing a user interface and control logic for a robot manipulator. We will be using the MATLAB suite of software tools, which includes the Robotics System Toolbox. Please take a look if you are interested in contributing!
